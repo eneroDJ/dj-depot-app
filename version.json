@@ -1,6 +1,6 @@
 {
-  "build": 77,
-  "apk": "DJDepot-77.apk",
-  "sha256": "a22f45265b5680684471eb75d5327db841ac1fa3bee1743797d57640b99e70c2",
-  "notes": "Primera actualización desde la propia app. Sin cambios en las funciones."
+  "build": 80,
+  "apk": "DJDepot-80.apk",
+  "sha256": "1f958613adcdea3f5bcc1327f51c9444a0463ab484e85bcb26ed5aea714f189e",
+  "notes": "Los archivos de sincronización con Rekordbox pasan a DJ Library › DJ Depot"
 }
