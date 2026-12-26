@@ -1,6 +1,6 @@
 {
-  "build": 102,
-  "apk": "DJDepot-102.apk",
-  "sha256": "4515029b87c703142cea4a85bc57a416ca42d6f5f680565ed021627072c6ac4a",
-  "notes": "Las canciones nuevas ya no pierden el color ni las estrellas. Género y comentarios: verlos, editarlos, filtrar y ordenar."
+  "build": 111,
+  "apk": "DJDepot-111.apk",
+  "sha256": "fad0d8cd1e1742df8a4ed94e1f87ac3fc7a736f8bf563f0e6b3fe948ccdea434",
+  "notes": "Los géneros combinados («Techno, Acid») salen en cada uno de sus géneros. Las canciones duplicadas por volver a copiar el archivo se juntan en una."
 }

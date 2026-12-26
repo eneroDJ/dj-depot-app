@@ -1,5 +1,5 @@
 # DJ Depot
 
-Instalador de DJ Depot para Android (versión 102): [DJDepot-102.apk](DJDepot-102.apk)
+Instalador de DJ Depot para Android (versión 111): [DJDepot-111.apk](DJDepot-111.apk)
 
 La app se actualiza sola desde aquí con AJUSTES → ACTUALIZAR.
