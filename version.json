@@ -1,6 +1,6 @@
 {
-  "build": 80,
-  "apk": "DJDepot-80.apk",
-  "sha256": "1f958613adcdea3f5bcc1327f51c9444a0463ab484e85bcb26ed5aea714f189e",
-  "notes": "Los archivos de sincronización con Rekordbox pasan a DJ Library › DJ Depot"
+  "build": 102,
+  "apk": "DJDepot-102.apk",
+  "sha256": "4515029b87c703142cea4a85bc57a416ca42d6f5f680565ed021627072c6ac4a",
+  "notes": "Las canciones nuevas ya no pierden el color ni las estrellas. Género y comentarios: verlos, editarlos, filtrar y ordenar."
 }
